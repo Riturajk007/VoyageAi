@@ -1,0 +1,7 @@
+{
+  "name": "VoyageAI Planner",
+  "description": "An intelligent travel planner that creates personalized itineraries with transport advice, cost estimates, and Google Maps integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
